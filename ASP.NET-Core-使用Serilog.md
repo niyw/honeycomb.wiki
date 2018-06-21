@@ -1,4 +1,4 @@
-安装Nuget包
+## 安装Nuget包
 ```powershell
 Install-Package Serilog.AspNetCore -DependencyVersion Highest
 Install-Package Serilog.Sinks.Console
@@ -6,7 +6,7 @@ Install-Package Serilog.Sinks.File
 Install-Package Serilog.Sinks.ElasticSearch
 ```
 
-修改programs.cs文件
+## 修改programs.cs文件
 ```csharp
 public static void Main(string[] args) {
     Log.Logger = new LoggerConfiguration()
@@ -45,7 +45,7 @@ public static IWebHost BuildWebHost(string[] args) =>
     .Build();
 }
 ```
-记录日志
+## 记录日志
 ```csharp
 public class ValuesController : Controller {
     private ILogger log = null;
