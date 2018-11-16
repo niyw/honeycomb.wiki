@@ -8,7 +8,7 @@ Install-Package Niyw.Configuration.SqlServer -Version 1.0.0
 dotnet add package Niyw.Configuration.SqlServer --version 1.0.0
 ```
 
-1. 打开Program.cs，修改：
+2. 打开Program.cs，修改：
 ```csharp
             WebHost.CreateDefaultBuilder(args)
             .UseStartup<Startup>();
@@ -30,3 +30,6 @@ dotnet add package Niyw.Configuration.SqlServer --version 1.0.0
             })
             .UseStartup<Startup>();
 ```
+
+3. 数据库更新配置后重启服务站点
+**注意：**当前在数据库修改配置后需重启站点
